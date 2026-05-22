@@ -1,0 +1,6 @@
+{
+  "name": "Endex Monitor",
+  "description": "Enterprise employee workstation monitoring and security telemetry console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
